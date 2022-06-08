@@ -1,0 +1,1 @@
+Welkom bij weekly-nerd-2122 wiki! Gebruik de sidebar om te navigeren naar een specifieke weekly nerd.
