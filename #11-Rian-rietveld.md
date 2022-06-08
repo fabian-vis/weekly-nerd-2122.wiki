@@ -1,0 +1,1 @@
+Ik heb deze Weekly nerd niet kunnen volgen omdat ik om dezelfde tijd het testen met mijn persoon van Human centerd design had (Eric). Volgens Vasilis was dit een "goede" reden om afwezig te zijn bij de weekly nerd.
