@@ -231,7 +231,80 @@ Dynamic filters
 Useful tips how to design better interfaces
 # #9 Chanel Mepschen
 
+_Triple _
+
+***
+
+Hoe ziet een gemiddelde front end setup eruit? 
+
+Git
+
+Npm packages
+
+Setup: 
+vanilla, library of frameworks
+
+Gebruiken veel react / next.js bij triple
+
+Typescript is een superset van javascript. Zorgt voor directe feedback in de editor
+
+Consistent blijven: eslint, prettier
+
+Css: minder foutgevoelig; sass
+
+Hoe zetten we bestanden om naar bestanden die de browser begrijpt? Webpack / vite
+
+Hoe kunnen we nogsteeds alle js features gebruiken? Babel
+
+Live zetten: azure, azure devops
+
+Hoe kan je de klant een preview geven: dev, acc , prod
+
 # #10 Leonie Watson
+
+_Lid van de W3C_
+
+_Is blind_
+
+***
+
+What is a good user experience?
+I need to be able to hear
+Well structuted
+Know where everything is
+Not figuring out how to use
+
+GUI architecture (grafisch)
+VUI Architecture (voice design)
+Character (what kind of voice, gender, accents)
+Design ( shape voices, manipulate )
+
+
+There is css speech but it is not supported in browsers. This is useful for voice design. 
+
+SSML voice and emphasis elements to style voice design.
+
+She is talking about designing voice to increase user experience. For example reading a scary movie with a scary voice instead of a boring voice.
+
+Describing images in a good way. Not just houses in Amsterdam but describe it in a more specific way. Give them the whole experience
+
+Build things properly
+
+Write proper content
+
+Punctuation isnt speaking out
+
+It is bad with links because you dont hear the punctuation.
+
+Acronyms (afkortingen)
+
+Using grammar exactly the same way and it will be alright
+
+Numbers are worse just life with it
+
+Performance 
+
+Screenreaders listen to readers much faster then you think. (Tyfus snel)
 
 # #11 Rian Rietveld
 
