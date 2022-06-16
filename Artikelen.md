@@ -83,6 +83,8 @@ _The sad part is: Cascade layers are currently only supported in Firefox most re
 
 [CSS-Tricks](https://css-tricks.com/css-cascade-layers/)
 
-# Artikel 2
+# TypeScript
+
+[Kijk deze nerd](https://www.youtube.com/watch?v=d56mG7DezGs)
 
 # Artikel 3
