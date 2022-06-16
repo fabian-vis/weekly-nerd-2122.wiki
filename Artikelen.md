@@ -85,6 +85,61 @@ _The sad part is: Cascade layers are currently only supported in Firefox most re
 
 # TypeScript
 
-[Kijk deze nerd](https://www.youtube.com/watch?v=d56mG7DezGs)
+TypeScript is a superset of JavaScript, meaning that it contains all of the functionality of JavaScript and adds extra layers on top of it. TypeScript offers the user more control over his code in the form of type annotations, interfaces and classes.
+
+JavaScript is dynamically typed. Therefore, programs written in JavaScript do not know the data type of a variable until that variable is assigned a value at runtime. This can result in bugs that are often overlooked, especially in large applications.
+
+TypeScript, on the other hand, uses static typing. Variables can be given a type when they are declared. TypeScript will check types at compile time, and throw an error if the variable is ever given a value of a different type. However, the error does not prevent the code from executing. The code will still be compiled into plain JavaScript and run normally.
+
+Static typing is optional in TypeScript. Variables can be given the type any, which will allow its values to be any type. If no type is given, the type will be set to any by default.
+
+Below is an example using TypeScript to assign a couple of different data types:
+
+```javascript
+
+let name:string = 'Fabian Vis'; 
+
+let isPresent:boolean = true;
+
+let fruits: string[] = ['Apple', 'Orange', 'Banana'];
+```
+
+Now an example with a function:
+
+```javascript
+
+function askForFood(food: string) {
+console.log(`May I please have ${food}?`);
+}
+
+```
+
+If we call askForFood(11), we will receive this error at compile time: Argument of type ‘11’ is not assignable to parameter of type ‘string’. However, the JavaScript file will still be created, and when ran, the following will log to the console: May I please have 11?
+
+TypeScript will also inform you if a function has been called with an unexpected number of arguments. If we call askForFood(), we will receive the error: Expected 1 arguments, but got 0. When ran, the JavaScript program will still log the following: May I please have undefined?
+
+you can also use interfaces to give types to object properties. We use the interface when creating objects that should have properties matching the ones we described in the interface.
+
+```javascript
+
+interface Student {
+  name: string,
+  major: string
+  graduationYear: number
+}
+const bestStudent: Student = {
+  name: 'Anne Smith',
+  major: 'History',
+  graduationYear: '2018'    //this is a string
+}
+
+```
+
+When compiling the above code, we would see the error: Types of property ‘graduationYear’ are incompatible. Type ‘string’ is not assignable to type ‘number’.
+
+
+
+
+
 
 # Artikel 3
