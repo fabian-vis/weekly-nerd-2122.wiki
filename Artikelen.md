@@ -171,3 +171,21 @@ Sadly though, AVIF is currently only supported for Chrome and Firefox. So you ha
 
 [Finally.agency](https://www.finally.agency/blog/what-is-avif-image-format)
 
+### WebP
+
+WebP is a modern image format that provides superior lossless and lossy compression for images on the web. Using WebP, webmasters and web developers can create smaller, richer images that make the web faster.
+
+WebP lossless images are [26% smaller](https://developers.google.com/speed/webp/docs/webp_lossless_alpha_study#results) in size compared to PNGs. WebP lossy images are [25-34% smaller](https://developers.google.com/speed/webp/docs/webp_study) than comparable JPEG images at equivalent [SSIM](https://en.wikipedia.org/wiki/Structural_similarity) quality index.
+
+WebP is supported in Google Chrome, Safari, Firefox, Edge and even the Opera browser!
+
+[developers.google.com](https://developers.google.com/speed/webp)
+
+### Photoshop
+
+Another way to reduce the image file size is by using the Save for Web command in Photoshop. When using this command, you want to adjust the image to the lowest file size possible while keeping an eye on image quality. This does require you to have Adobe Photoshop though.
+
+![image](https://user-images.githubusercontent.com/70572501/174109459-b1de28d2-d751-4368-a2bc-c05dd6675c80.png)
+
+[Shopify](https://www.shopify.com/blog/7412852-10-must-know-image-optimization-tips)
+
