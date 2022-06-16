@@ -42,6 +42,43 @@ Layers can also be grouped with nested layers:
   p { color: blue; } 
 } 
 ```
+
+From there, you have the ability to create several layers and arrange them in any way you desire: 
+@layer base { 
+
+  a { 
+    color: red; /* ignored */ 
+  } 
+
+ 
+
+  .link { 
+    color: blue; /* ignored */ 
+  } 
+} 
+
+
+ 
+@layer typography { 
+  a { 
+    color: green; /* styles all links */ 
+  } 
+} 
+
+ 
+
+@layer utilities { 
+  .orange { 
+    color: orange;  /* styles all .orange */ 
+  } 
+}
+Let’s say that we have the the following layer stack at the top of your CSS file: 
+@layer base, typography, utilities; 
+It will make all the links appear green, except the .orange one which will be orange.
+
+
+The sad part is: Cascade layers are currently only supported in Firefox most recent version. Chrome edge and safari still do not support cascade layers!
+
 # Artikel 2
 
 # Artikel 3
