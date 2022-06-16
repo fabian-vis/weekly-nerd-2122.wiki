@@ -231,7 +231,7 @@ Dynamic filters
 Useful tips how to design better interfaces
 # #9 Chanel Mepschen
 
-_Triple _
+_Triple_
 
 ***
 
