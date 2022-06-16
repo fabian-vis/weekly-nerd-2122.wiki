@@ -17,3 +17,5 @@ Aan de front-end de keus om te bepalen welke elementen responsie zijn tussen bep
 Cyd gebruikt Wordpress als framework en bouwt daar zelf op door. Dit doet ze omdat Wordpress makkelijker onderhoudbaar is voor de gebruiker.
 
 Accessibility = Super belangrijk
+
+# bruh
