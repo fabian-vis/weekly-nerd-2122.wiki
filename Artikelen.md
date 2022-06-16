@@ -138,6 +138,10 @@ const bestStudent: Student = {
 When compiling the above code, we would see the error: Types of property ‘graduationYear’ are incompatible. Type ‘string’ is not assignable to type ‘number’.
 
 
+In Visual Studio Code TypeScript will also present the errors to the developers while they are typing the code. Companies all over the world are using TypeScript daily.
+
+So in short: TypeScript helps the user by correcting simple mistakes which makes things much easier and quicker!
+
 
 
 
