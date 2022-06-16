@@ -1,7 +1,5 @@
 # Cascade Layers
 
-[CSS-Tricks](https://css-tricks.com/css-cascade-layers/)
-
 CSS Cascade Layers are intended to solve problems in CSS. Lets say you want to override styles from somewhere else in our code. Normally you'd do it with certion Methodologies or best practices but with Cascade layers you can give the user more direct control over the cascade. This way we can could more intentionally cascading systems.
 
 A Cascade Layer can be created in 3 different ways:
@@ -79,7 +77,11 @@ Let’s say that we have the the following layer stack at the top of your CSS fi
 
 It will make all the links appear green, except the .orange one which will be orange.
 
-The sad part is: Cascade layers are currently only supported in Firefox most recent version. Chrome edge and safari still do not support cascade layers!
+_The sad part is: Cascade layers are currently only supported in Firefox most recent version. Chrome edge and safari still do not support cascade layers!_
+
+[Positivethinking.tech](https://positivethinking.tech/insights/css-cascade-layers-explained/)
+
+[CSS-Tricks](https://css-tricks.com/css-cascade-layers/)
 
 # Artikel 2
 
