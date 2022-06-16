@@ -8,12 +8,6 @@ Al met al vond ik Build heel erg gaaf en leek het mij wel wat om daar te werken.
 
 # Label A
 
-n de tweede week mochten we naar Label A. Label A zit op het Leidseplein, dus vanaf school ook goed bereikbaar.
-
-Bij Labal A werden we ontvangen door Gavin Ligthart. Eerst kregen we een rondleiding door hun kantoor, waarna we een presentatie kregen van Gavin. Zo vertelde hij over Label A en hoe zij te werk gaan. Hij vertelde ook dat stagiaires en nieuwe werknemers eerst in een begeleid traject terecht komen om zo zo goed mogelijk te integreren in het bedrijf.
-
-Daarna vertelde hij dat ze bij Label A vooral met TypeScript werken. We kregen dan ook een workshop over TypeScript met een aantal oefeningen waarmee duidelijk werd hoe TypeScript werkt en welke voordelen dit met zich meebrengt. [Hier](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/TypeScript) vertel ik meer over TypeScript.
-
 [Label A](https://www.labela.nl)
 
 Label A is een Digital Agency gevestigd op het Leidseplein.
