@@ -189,3 +189,7 @@ Another way to reduce the image file size is by using the Save for Web command i
 
 [Shopify](https://www.shopify.com/blog/7412852-10-must-know-image-optimization-tips)
 
+
+### Conclusion
+
+These are just a couple of ways to reduce the image size of your image. There are also other ways to make your images score better in SEO which in turn also makes you score better in google but that is a whole different topic!
