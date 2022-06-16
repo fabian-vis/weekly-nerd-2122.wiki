@@ -42,7 +42,7 @@ Css is voor codering: automata small pattern complex apps psuedo randoms multime
 In a world of javascript frameworks and over-engineered websites embrace the simplicity and freshness of using plain html and css.
 
 
-# #3 Bram van Dammen
+# #3 Bram van Damme
 _Front-end developer_
 
 _Eigen Blog: [bram.us](https://www.bram.us)_
