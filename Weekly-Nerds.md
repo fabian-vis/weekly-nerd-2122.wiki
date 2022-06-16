@@ -18,3 +18,30 @@ Aan de front-end de keus om te bepalen welke elementen responsie zijn tussen bep
 Cyd gebruikt Wordpress als framework en bouwt daar zelf op door. Dit doet ze omdat Wordpress makkelijker onderhoudbaar is voor de gebruiker.
 
 Accessibility = Super belangrijk
+
+# #2 Alvaro Montoro
+
+Portfolio: https://alvaromontoro.com
+
+Software engineer uit Austin Texas
+UI manager bij visa
+
+Gebruikt React met CSS voor theming
+
+# #3 Bram van Dammen
+
+# #4 Fenna
+
+# #5 Nils Binder
+
+# #6 Krijn
+
+# #7 Aaron Gustafson
+
+# #8 Vitaly Friedman
+
+# #9 Chanel Mepschen
+
+# #10 Leonie Watson
+
+# #11 Rian Rietveld
