@@ -91,15 +91,144 @@ Stylesheet in stroken opdelen en zelf de volgorde van de stroken bepalen.
 @layer reset, base, components
 
 # #4 Fenna
+_Oud student CMD_
+
+_Front end developer bij bakken en baeck_
+
+***
+
+Maakt hele gave animatie websites
+
+Toegankelijkheid wordt niet veel gebruikt in het werken bij haar. Het is in de us zelf illegaal om een niet toegankelijke website te hebben.
+
+Wat is de waarde van een website die alleen maar mooi eruit ziet maar niet toegankelijk is.
+
+Generative arts: kunst gemaakt van autonoom systeem.
+
+Doormiddel van wiskunde berekeningen van de computer maakt zij kunstwerken
 
 # #5 Nils Binder
 
+_css wizard_
+
+_9elements_
+
+_Blog_
+
+***
+
+Making accessable websites with modern web design
+
+Ik vond het erg interessant en leuk dat hij een soort demo deed hoe hij met typografie werkt en ook fijn hoe hij zijn gedachte gang erbij vertelde.
+
+De counter-reset en counter-increment zijn super handig om te gebruiken en kende ik nog niet
+
+Fancy border radius is ook een handige tool
+
+
 # #6 Krijn
+_Front end en backender_
+
+_Zieke badminton speler_
+
+***
+
+Qr code is van groot belang
+Qr code voor het tellen van een sport wedstrijd
+
+Werkwijze:
+Dichtbij fysieke telbord blijven
+Wekelijks testen met mensen (kijken wat ze doen, vragen stellen)
+Kijken hoe t gebruikt word( wat vond je ervan?)
+Bugs verbeteringen en suggesties
+Niet alles hoef je te doen
+
+Conclusie:
+Een web app is nooit af
+
+Lessons learned
+Html first = instant load
+Keep it simple
+Progressive enhancement werkt nog steeds
+Wat je ook bedenkt, het word misbruikt
+Doorontwikkeling is moeilijk
 
 # #7 Aaron Gustafson
+_Werkt bij microsoft_
+
+***
+
+Chasing screen sizes is clearly a fools errand
+
+Treat your ideal scenario as an edge case
+
+Approach our job with open eyes and empathy for others
+
+Graceful degredation
+
+1. Focus on what matters
+1. Write it out, then read it back
+1. Look for semantics that support steps 1 and 2
+1. Think about how design can improve comprehension
+1. Consider how your design choices impact the reading experience
+1. Think about the many different ways folks might interact 
+1. Map the potential experiences
+1. Iterate
 
 # #8 Vitaly Friedman
+_Smash magazine_
 
+_Yellowlab.tools_
+
+***
+
+### Deel 1
+Boosting web performance in 2022
+
+State of things:
+Things are much more complicated nowadays
+
+What is de audiencr we are dealing with and what kind of devices they are running.
+
+Performance inequality gap
+
+Jquery is still the most used on the web
+
+Browser extensions have a huge impact on your cpu browser loading time
+
+Performancr optimizing
+
+core web vitals
+Page experience ranking
+
+Avif is nieuw en super snel
+
+Jpeg xl is ook nieuw
+
+Web fonts
+
+Fonts have different sizes
+
+Font display- optional
+
+Yellowlab good tool
+
+### Deel 2 
+
+Some things are inheritly complex
+
+Data managers require user input (filling in forms)
+
+Information systems
+
+Navigation
+Complex menus
+Sidebar navigation
+A-z pattern
+Sideways breadcrumbs
+Dynamic filters
+
+Useful tips how to design better interfaces
 # #9 Chanel Mepschen
 
 # #10 Leonie Watson
