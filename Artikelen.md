@@ -142,8 +142,32 @@ In Visual Studio Code TypeScript will also present the errors to the developers 
 
 So in short: TypeScript helps the user by correcting simple mistakes which makes things much easier and quicker!
 
+# Optimization of images
 
+From not only own experiences but also from the weekly nerd with Vitaly Friedman I learned that Images can really reduce a website's load time. Load times are vital because no one wants to wait 20 seconds before a website is loaded, most people actually lose interest when a page takes longer then 10 seconds to load.So I decided to take a look at how to improve a image in a way that it positively increases the loading time of a website.
 
+The most important thing to remember is the more Kb or MB your image is the longer it takes to load. With that in mind lets take a look at how to decrease an image size.
 
+### JPEG XL
 
-# Artikel 3
+The JPEG XL has an and is particularly optimized for responsive web environments, so that content renders well on a wide range of devices. Moreover, it includes several features that help transition from the legacy JPEG format.
+Migrating to JPEG XL reduces storage costs because servers can store a single JPEG XL file to serve both JPEG and JPEG XL clients. Existing JPEG files can be losslessly transcoded to JPEG XL, significantly reducing their size. These can be restored into the exact same JPEG file, ensuring backward compatibility with existing JPEG-based applications. This provides a smooth transition from legacy JPEG platforms to the modern JPEG XL.
+
+<img width="678" alt="Schermafbeelding 2022-06-16 om 17 30 25" src="https://user-images.githubusercontent.com/70572501/174106075-0f15f826-cb77-4a51-a89f-1875b09c5760.png">
+
+[jpeg.org](https://jpeg.org/jpegxl/)
+
+### AVIF
+
+An AVIF image offers significant file size reduction compared with JPEG, PNG and WebP and is currently supported on Google Chrome, Firefox and Android. 
+
+AVIF is the still picture format created from an extraction of the keyframes of the video format AV1 which is developed by [Alliance for Open Media (AOMedia)](https://aomedia.org/) in collaboration with Google, Cisco and Xiph.org. This new technology is getting a lot of praise with [Netflix already claiming](https://netflixtechblog.com/avif-for-next-generation-image-coding-b1d75675fe4) the AVIF image format to be far superior to the JPEG, PNG and even the newer WebP image formats for it’s image quality to compressed file size ratio. With the JPEG having been around for decades it is certainly time for a new advanced alternative, making the AVIF a really exciting development with  the potential to be widely adopted.
+
+The AVIF image format offers significant file size reduction for lossy images compared with JPEG and even WebP. A lossy image is when unnecessary data from the original image file is removed to reduce the data size, this process however is irreversible. On average there is a 50% saving by using an AVIF image compared to a JPEG and 20% savings compared to WebP images.
+
+![image](https://user-images.githubusercontent.com/70572501/174107302-f1d4c02e-5c37-4bd4-9c49-997d8a7e2160.png)
+
+Sadly though, AVIF is currently only supported for Chrome and Firefox. So you have to use something different on IOS devices and safari MacOS users.
+
+[Finally.agency](https://www.finally.agency/blog/what-is-avif-image-format)
+
